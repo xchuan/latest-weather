@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Sat Nov 28 2026 11:21:49 GMT+0000 (Coordinated Universal Time) -->
-  ![Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Sun Nov 29 2026 11:30:40 GMT+0000 (Coordinated Universal Time) -->
+  ![Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-11-29
+  2026-11-30
 
-  [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)
+  [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)
 <!-- END -->
 
 
