@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Sun Nov 29 2026 11:30:40 GMT+0000 (Coordinated Universal Time) -->
-  ![Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Mon Nov 30 2026 12:56:59 GMT+0000 (Coordinated Universal Time) -->
+  ![The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-11-30
+  2026-12-01
 
-  [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)
+  [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)
 <!-- END -->
 
 
