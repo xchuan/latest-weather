@@ -12,7 +12,7 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Tue Dec 01 2026 20:25:43 GMT+0000 (Coordinated Universal Time) -->
+<!--  Tue Dec 01 2026 22:58:18 GMT+0000 (Coordinated Universal Time) -->
   ![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
   2026-12-02
