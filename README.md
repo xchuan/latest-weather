@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Wed Dec 09 2026 15:56:54 GMT+0000 (Coordinated Universal Time) -->
-  ![Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Thu Dec 10 2026 17:43:33 GMT+0000 (Coordinated Universal Time) -->
+  ![Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-10
+  2026-12-11
 
-  [Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg)
+  [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)
 <!-- END -->
 
 
