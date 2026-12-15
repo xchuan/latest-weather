@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Mon Dec 14 2026 18:32:36 GMT+0000 (Coordinated Universal Time) -->
-  ![Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Tue Dec 15 2026 22:38:30 GMT+0000 (Coordinated Universal Time) -->
+  ![Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-15
+  2026-12-16
 
-  [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
+  [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
 <!-- END -->
 
 
