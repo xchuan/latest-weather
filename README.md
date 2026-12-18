@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Thu Dec 17 2026 09:16:25 GMT+0000 (Coordinated Universal Time) -->
-  ![First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Fri Dec 18 2026 09:09:44 GMT+0000 (Coordinated Universal Time) -->
+  ![Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-18
+  2026-12-19
 
-  [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg)
+  [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)
 <!-- END -->
 
 
