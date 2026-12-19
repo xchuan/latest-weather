@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Fri Dec 18 2026 09:09:44 GMT+0000 (Coordinated Universal Time) -->
-  ![Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Sat Dec 19 2026 08:53:42 GMT+0000 (Coordinated Universal Time) -->
+  ![Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-19
+  2026-12-20
 
-  [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)
+  [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)
 <!-- END -->
 
 
