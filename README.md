@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Sun Dec 20 2026 08:59:59 GMT+0000 (Coordinated Universal Time) -->
-  ![Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Mon Dec 21 2026 10:05:21 GMT+0000 (Coordinated Universal Time) -->
+  ![The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-21
+  2026-12-22
 
-  [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)
+  [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)
 <!-- END -->
 
 
