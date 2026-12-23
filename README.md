@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Tue Dec 22 2026 11:57:34 GMT+0000 (Coordinated Universal Time) -->
-  ![Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Wed Dec 23 2026 09:34:31 GMT+0000 (Coordinated Universal Time) -->
+  ![The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-23
+  2026-12-24
 
-  [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)
+  [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg)
 <!-- END -->
 
 
