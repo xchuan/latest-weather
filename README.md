@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Thu Dec 24 2026 09:51:34 GMT+0000 (Coordinated Universal Time) -->
-  ![Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Fri Dec 25 2026 09:54:10 GMT+0000 (Coordinated Universal Time) -->
+  ![Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-25
+  2026-12-26
 
-  [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)
+  [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)
 <!-- END -->
 
 
