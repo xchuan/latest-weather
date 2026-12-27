@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Sat Dec 26 2026 09:26:39 GMT+0000 (Coordinated Universal Time) -->
-  ![Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Sun Dec 27 2026 09:49:39 GMT+0000 (Coordinated Universal Time) -->
+  ![Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-27
+  2026-12-28
 
-  [Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg)
+  [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)
 <!-- END -->
 
 
