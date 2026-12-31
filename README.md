@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Wed Dec 30 2026 10:19:10 GMT+0000 (Coordinated Universal Time) -->
-  ![Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Thu Dec 31 2026 10:11:32 GMT+0000 (Coordinated Universal Time) -->
+  ![Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2026-12-31
+  2027-01-01
 
-  [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)
+  [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)
 <!-- END -->
 
 
