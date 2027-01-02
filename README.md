@@ -12,12 +12,12 @@ git push -u origin main
 使用 `deno`、`Github Actions` 自动抓取 `Bing` 搜索每天的首页背景图。
 
 <!-- BEGIN -->
-<!--  Fri Jan 01 2027 10:42:22 GMT+0000 (Coordinated Universal Time) -->
-  ![Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
+<!--  Sat Jan 02 2027 09:54:11 GMT+0000 (Coordinated Universal Time) -->
+  ![Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)
 
-  2027-01-02
+  2027-01-03
 
-  [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)
+  [Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg)
 <!-- END -->
 
 
